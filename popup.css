@@ -1,0 +1,23 @@
+body {
+  color: #222;
+  font: 13px/1.4 system-ui, sans-serif;
+  margin: 12px;
+  min-width: 190px;
+}
+
+h1 {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+label {
+  display: block;
+  margin: 7px 0;
+  white-space: nowrap;
+}
+
+p {
+  color: #666;
+  font-size: 11px;
+  margin: 12px 0 0;
+}

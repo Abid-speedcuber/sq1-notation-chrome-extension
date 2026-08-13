@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "Sq1 Notation extension for cstimer",
+  "version": "1.0.0",
+  "description": "Displays csTimer Square-1 scrambles in Abid's Notation.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Sq1 Notation extension for cstimer",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://cstimer.net/*",
+        "https://www.cstimer.net/*",
+        "http://cstimer.net/*",
+        "http://www.cstimer.net/*",
+        "https://cstimer.org/*",
+        "https://www.cstimer.org/*",
+        "http://cstimer.org/*",
+        "http://www.cstimer.org/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["kompact-font.ttf"],
+      "matches": [
+        "https://cstimer.net/*",
+        "https://www.cstimer.net/*",
+        "http://cstimer.net/*",
+        "http://www.cstimer.net/*",
+        "https://cstimer.org/*",
+        "https://www.cstimer.org/*",
+        "http://cstimer.org/*",
+        "http://www.cstimer.org/*"
+      ]
+    }
+  ]
+}

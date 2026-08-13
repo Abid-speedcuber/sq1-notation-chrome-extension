@@ -1,0 +1,34 @@
+.cstimer-notation-mode-abid .cstimer-abid-notation-overlay {
+  font-family: "CSTimerAbidKompact", monospace !important;
+  font-variant-ligatures: none !important;
+}
+
+.cstimer-notation-mode-clean .cstimer-abid-notation-overlay,
+.cstimer-notation-mode-karn .cstimer-abid-notation-overlay,
+.cstimer-notation-mode-cskarn .cstimer-abid-notation-overlay {
+  font-family: Arial, sans-serif !important;
+}
+
+.cstimer-abid-notation-host {
+  position: relative !important;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+
+.cstimer-abid-notation-host > *:not(.cstimer-abid-notation-overlay) {
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+
+.cstimer-abid-notation-overlay {
+  color: var(--cstimer-abid-color, currentColor) !important;
+  display: block !important;
+  font-size: var(--cstimer-abid-font-size, 1em) !important;
+  line-height: var(--cstimer-abid-line-height, normal) !important;
+  pointer-events: none !important;
+  position: static !important;
+  text-align: inherit !important;
+  white-space: inherit !important;
+}
